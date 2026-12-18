@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none">
+  <defs>
+    <linearGradient id="ng-bg" x1="0" y1="0" x2="256" y2="256" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#160b2e"/>
+      <stop offset="55%" stop-color="#2a1154"/>
+      <stop offset="100%" stop-color="#4a115a"/>
+    </linearGradient>
+    <linearGradient id="ng-mic" x1="88" y1="42" x2="168" y2="176" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f472b6"/>
+      <stop offset="50%" stop-color="#c084fc"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="ng-glow" x1="40" y1="196" x2="216" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ec4899"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="56" fill="url(#ng-bg)"/>
+  <circle cx="128" cy="118" r="88" stroke="url(#ng-glow)" stroke-opacity="0.32" stroke-width="6"/>
+  <path d="M52 134 C72 110, 86 156, 106 132" stroke="#f472b6" stroke-width="7" stroke-linecap="round" opacity="0.7"/>
+  <path d="M150 132 C170 108, 184 156, 204 134" stroke="#38bdf8" stroke-width="7" stroke-linecap="round" opacity="0.7"/>
+  <rect x="98" y="48" width="60" height="92" rx="30" fill="url(#ng-mic)"/>
+  <line x1="108" y1="74" x2="148" y2="74" stroke="#160b2e" stroke-opacity="0.45" stroke-width="5" stroke-linecap="round"/>
+  <line x1="106" y1="92" x2="150" y2="92" stroke="#160b2e" stroke-opacity="0.45" stroke-width="5" stroke-linecap="round"/>
+  <line x1="108" y1="110" x2="148" y2="110" stroke="#160b2e" stroke-opacity="0.45" stroke-width="5" stroke-linecap="round"/>
+  <path d="M78 118 C78 150 100 170 128 170 C156 170 178 150 178 118" stroke="#f5d0fe" stroke-width="11" stroke-linecap="round"/>
+  <line x1="128" y1="170" x2="128" y2="204" stroke="#f5d0fe" stroke-width="11" stroke-linecap="round"/>
+  <line x1="96" y1="204" x2="160" y2="204" stroke="#f472b6" stroke-width="11" stroke-linecap="round"/>
+  <circle cx="192" cy="64" r="10" fill="#fbbf24"/>
+  <circle cx="66" cy="70" r="6" fill="#38bdf8"/>
+</svg>

@@ -1,0 +1,78 @@
+schema_version: 2
+manifest_role: submitted-input
+profile: standalone
+app_id: io.github.nimiplatform.nightingale
+public_slug: nightingale
+carriers:
+  - managed-web
+  - web
+routing_mode: spa
+surface_tone: auto
+access_mode: guest-preview
+locales:
+  en:
+    display_name: Nightingale
+    summary: Local-first home karaoke stage with synchronized .lrc lyric teleprompter, live autocorrelation pitch contour guide, Web Audio backing tracks with vocal guide, key/tempo transposer, party queue, local S/A/B/C leaderboard, and an on-demand AI Vocal Coach.
+  zh:
+    display_name: Nightingale 家庭卡拉OK舞台
+    summary: 本地优先的家庭卡拉OK舞台应用，支持标准 .lrc 歌词同步提词器、实时自相关音高轮廓引导、内置 Web Audio 伴奏与原唱导唱开关、升降调与变速调节、派对点歌队列、本地 S/A/B/C 评分榜以及按需 AI 歌词创作与声乐教练。
+app_access:
+  - runtime.consume
+  - integration.provide
+ai_slots:
+  - slot_id: vocal_coach
+    capability_contract: text.generate
+    label: AI Karaoke Songwriter & Vocal Coach
+    description: On-demand AI karaoke lyricist, duet arranger, and vocal warm-up coach that writes timestamped .lrc songs with target melody MIDI notes and vocal breath tips directly onto the Nightingale stage.
+    required: true
+remote_access:
+  mode: direct
+storage_policy:
+  kind: nimi-mediated-default
+build:
+  output_dir: dist/renderer
+  build_command: pnpm run build
+  test_command: pnpm run test:app
+  targets:
+    desktop-universal:
+      payload_path: dist/renderer
+      runtime_entry: payload/index.html
+      build_command: pnpm run build
+    web:
+      payload_path: dist-web
+      runtime_entry: payload/index.html
+      build_command: pnpm run build:web
+local_development:
+  electron:
+    renderer_origin: http://127.0.0.1:4515
+  web:
+    command: pnpm run dev:web
+    local_port: 4515
+safety_profile:
+  intended_audience: general
+  content_descriptors: []
+  ai:
+    direct_interaction: true
+    interaction_notice: present
+    risk_features: []
+    subject_notice: not-applicable
+    outputs:
+      - modality: text
+        exposure: exportable
+        publication_control: not-applicable
+        in_product_notice: present
+        export_visible_marking: absent
+        machine_readable_marking: absent
+  data_practices:
+    publisher_direct_external_network: false
+    telemetry: []
+    third_party_account: none
+    user_content_sharing: none
+    commercial_features: []
+    sensitive_data_categories: []
+  high_impact_decision_uses: []
+metadata:
+  icon: assets/icon.png
+  author: Nightingale contributors (rzru/nightingale); Nimi adaptation contributors
+  homepage_url: https://github.com/nimiplatform/nightingale
+  support_url: https://github.com/nimiplatform/nightingale/issues
