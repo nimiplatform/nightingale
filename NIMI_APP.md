@@ -39,6 +39,6 @@ When connected to Nimi Runtime, Nightingale passively exposes the local integrat
 
 ## Help & Upstream Project
 
-- Nightingale Nimi adaptation & issue tracker: https://github.com/nimiplatform/nightingale/issues
+- [Nimi fork](https://github.com/nimiplatform/nightingale) · [Report an issue](https://github.com/nimiplatform/nimi/issues)
 - Upstream Nightingale project (GPL-3.0-or-later License): https://github.com/rzru/nightingale
 - Upstream Nightingale documentation & releases: https://github.com/rzru/nightingale/releases
